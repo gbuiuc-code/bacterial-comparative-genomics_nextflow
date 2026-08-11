@@ -1,0 +1,10 @@
+genomes/
+results/
+work/
+.nextflow/
+*.fasta
+*.fa
+*.fna
+*.fastq
+*.fastq.gz
+.nextflow.log*
